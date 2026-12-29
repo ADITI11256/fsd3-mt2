@@ -204,3 +204,5 @@ Open `http://localhost:5173` in your browser.
 - Search regex input is escaped to avoid ReDoS/regex injection.
 - Item creation explicitly enforces initial status `Open` server-side.
 - Roll number and name (`Aditi Tiwari` · `2500320100076`) are displayed in the footer on every page.
+BACKEND DEPLOYED LINK ---- https://fsd3-mt2-aida.onrender.com
+FRONTEND DEPLOYED LINK---https://fsd3-mt2-1-qdby.onrender.com/
